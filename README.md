@@ -13,8 +13,9 @@ Building software, exploring systems, solving engineering problems.
 
 ---
 
-<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 5px;">
-<div>
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 0 / Currently working on
 
@@ -26,8 +27,9 @@ Building an HTTP server from scratch to understand networking, concurrency and s
 
 A platform to organize, store and revisit personal knowledge.
 
-</div>
-<div>
+</td>
+
+<td width="50%" valign="top">
 
 ### 1 / Past projects
 
@@ -35,27 +37,8 @@ A platform to organize, store and revisit personal knowledge.
 
 Multi-source RAG with heuristic + agent routing.
 
-</div>
-<div>
-
-### 2 / Tech stack
-
-**Languages :** Java · Go · Python · JavaScript
-
-**Backend :** Spring Boot · Quarkus · FastAPI
-
-**Frontend :**
-React · TypeScript
-
-**Infrastructure :** Docker · Linux · PostgreSQL
-
-</div>
-<div>
-
-### 3 / Interests
-
-</div>
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
