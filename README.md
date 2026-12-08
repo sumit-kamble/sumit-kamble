@@ -7,15 +7,14 @@
 
 Building software, exploring systems, solving engineering problems.
 
-[LinkedIn](https://www.linkedin.com/in/sumitkamble7/) · [X](https://x.com/laterkoux) · [Mail](sumitbkamble2@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/sumitkamble7/) · [X](https://x.com/laterkoux) · [sumitbkamble2@gmail.com](mailto:sumitbkamble2@gmail.com)
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 5px;">
+<div>
 
 ### 0 / Currently working on
 
@@ -27,10 +26,19 @@ Building an HTTP server from scratch to understand networking, concurrency and s
 
 A platform to organize, store and revisit personal knowledge.
 
-</td>
-<td width="50%" valign="top">
+</div>
+<div>
 
-### 1 / Tech stack
+### 1 / Past projects
+
+**Research Assistant**
+
+Multi-source RAG with heuristic + agent routing.
+
+</div>
+<div>
+
+### 2 / Tech stack
 
 **Languages :** Java · Go · Python · JavaScript
 
@@ -41,25 +49,13 @@ React · TypeScript
 
 **Infrastructure :** Docker · Linux · PostgreSQL
 
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 2 / Past projects
-
-**Research Assistant**
-
-Multi-source RAG with heuristic + agent routing.
-
-</td>
-<td width="50%" valign="top">
+</div>
+<div>
 
 ### 3 / Interests
 
-</td>
-</tr>
-</table>
+</div>
+
+</div>
 
 ---
